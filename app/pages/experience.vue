@@ -20,10 +20,10 @@ const experience: ExperienceEntry[] = [
         dates: 'March 2025 – Present',
         highlight: 'Good Samaritan Award recipient, April 2026',
         bullets: [
-            'Design and build scalable, reliable applications, from Figma prototype through production deployment.',
-            'Deliver product presentations across every level of the business including bi-weekly stakeholder showcases, company-wide stage and video briefings, and live customer demos.',
-            'Design system author, test-driven development champion, raising code quality and aligning product vision to pixels.',
+            'Design mentor and front-end architect, test-driven development champion, raising code quality and aligning product vision to pixels.',
             'Serve as the team\'s voice for user-centered design, mentoring peers on research and usability best practices.',
+            'Deliver product presentations across every level of the business including bi-weekly stakeholder showcases, company-wide stage and video briefings, and live customer demos.',
+            'Cut design-to-build cycle time by replacing Figma with an in-product design workflow: a reusable component library with AI mockup skills that produce high-fidelity prototypes backed by real data contracts.',
             'Shipped LLM-powered search, custom reporting, and assessment dashboards used by hundreds of users across a global workforce.',
         ],
     },
